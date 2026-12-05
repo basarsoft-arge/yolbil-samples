@@ -1,0 +1,63 @@
+package com.basarsoft.connectedyolbil.model.dto
+
+// Ag ve servis katmaninda kullanilan DTO model tanimlarini icerir.
+
+import com.google.gson.JsonElement
+
+data class DTOAddressInfo(
+    var adres: String? = null,
+    var tip: String? = null,
+    var poiadi: String? = null,
+    var csb: String? = null,
+    var mahalle: String? = null,
+    var ilce: String? = null,
+    var il: String? = null,
+    var boylam: Double = 0.0,
+    var enlem: Double = 0.0,
+    var il_id: Int = 0,
+    var ilce_id: Int = 0,
+    var mah_id: Int = 0,
+    var cs_id: Int = 0,
+    var uavt: Int = 0,
+    var mesafe: Int = 0,
+    var poiid: Int = 0,
+    var csb_eskiadi: String? = null,
+    var buildingID: Int = 0,
+    var buildingNO: String? = null,
+    var CS_ID: Int = 0,
+    var FC: Int = 0,
+    var Il_Adi: String? = null,
+    var Il_ID: Int = 0,
+    var Ilce_Adi: String? = null,
+    var Ilce_ID: Int = 0,
+    var KapiID: Int = 0,
+    var KapiNo: String? = null,
+    var KapiUavtKodu: String? = null,
+    var KapiUavtYapiNo: String? = null,
+    var landUse: JsonElement? = null,
+    var Mahalle_Adi: String? = null,
+    var Mahalle_ID: Int = 0,
+    var POSTAKODU: Int = 0,
+    var Ulke_Adi: String? = null,
+    var Yol_Adi: String? = null,
+    var Yol_ID: Int = 0,
+    var YolHizlimit: Int = 0,
+    var YolTipi: String? = null,
+    var YolUavtKodu: Int = 0,
+    var AdresBasligi: String? = null, // Favori konumlar için adres başlığı
+    var searchResultId: Long? = null,
+    var searchResultType: String? = null,
+    var searchSource: String? = null,
+    var searchIsUserData: Boolean = false,
+    var searchHistoryDate: String? = null,
+    var searchPoiBrandId: Long? = null,
+    var searchBrandIds: List<Long> = emptyList(),
+    var searchPoiSubCategoryId: Long? = null,
+    var searchPoiSubCategoryIds: List<Long> = emptyList(),
+    var searchHasCoordinates: Boolean? = null,
+    var searchWkt: String? = null,
+    var searchRawPayload: String? = null,
+    var searchDetailPayload: String? = null,
+    @Transient var searchTransactionId: String? = null
+
+    )

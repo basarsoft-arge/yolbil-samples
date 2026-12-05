@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Source: yolda_tehlike_var.svg -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="30dp" android:height="30dp" android:viewportWidth="30" android:viewportHeight="30">
+    <path android:pathData="M14.875 29.375c8.008 0 14.5-6.492 14.5-14.5s-6.492-14.5-14.5-14.5-14.5 6.492-14.5 14.5 6.492 14.5 14.5 14.5Z" android:fillColor="#ffffff" android:strokeColor="#17263C" android:strokeAlpha=".28" android:strokeWidth=".75" />
+    <path android:pathData="M14.875 27.225c6.82 0 12.35-5.53 12.35-12.35s-5.53-12.35-12.35-12.35-12.35 5.53-12.35 12.35 5.53 12.35 12.35 12.35" android:fillColor="#F3B544" />
+    <path android:pathData="M13.784 7.347a1.259 1.259 0 0 1 2.182 0l6.715 11.163a1.258 1.258 0 0 1-1.091 1.93H8.16a1.258 1.258 0 0 1-1.09-1.93z" android:fillColor="#222A35" />
+    <path android:pathData="M14.875 11.124v4.281Z" android:fillColor="#000000" />
+    <path android:pathData="M14.875 11.124v4.281" android:fillColor="#00000000" android:strokeColor="#F3B544" android:strokeWidth="2.3" android:strokeLineCap="round" />
+    <path android:pathData="M14.875 19.098a1.091 1.091 0 1 0 0-2.183 1.091 1.091 0 0 0 0 2.183" android:fillColor="#F3B544" />
+</vector>

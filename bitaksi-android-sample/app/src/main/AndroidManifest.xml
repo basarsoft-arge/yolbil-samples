@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="androidx.car.app.NAVIGATION_TEMPLATES"/>
+    <uses-permission android:name="androidx.car.app.ACCESS_SURFACE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+
+
+
+
+
+
+    <application
+        android:name=".application.MyApplication"
+        android:allowBackup="true"
+        android:usesCleartextTraffic="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_app_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_app_icon"
+        android:theme="@style/Theme.YolbilConnected"
+        tools:targetApi="31"
+        android:supportsRtl="true"
+        android:configChanges="orientation|screenSize"
+        tools:ignore="EmojiCompat">
+
+        <!-- Launcher ve Android Auto için ana activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.YolbilConnected"
+            android:supportsPictureInPicture="true"
+            android:screenOrientation="unspecified"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|locale|layoutDirection|uiMode">
+
+            <!-- Uygulama ikonundan açılma -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Android Auto NAVIGATE -->
+            <intent-filter>
+                <action android:name="androidx.car.app.action.NAVIGATE" />
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="geo"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Harici uygulamalardan rota başlatma için deep link activity -->
+        <activity
+            android:name=".deeplink.RouteDeepLinkActivity"
+            android:exported="true"
+            android:theme="@style/Theme.YolbilConnected"
+            android:taskAffinity="">
+
+            <!-- geo -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="geo" />
+                <data android:scheme="google.navigation"/>
+            </intent-filter>
+
+            <!-- google.navigation -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="google.navigation" />
+            </intent-filter>
+
+            <!-- https://www.google.com/maps/... -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
+                    android:host="www.google.com"
+                    android:pathPrefix="/maps" />
+                <!-- Some devices/apps may pass http instead of https -->
+                <data android:scheme="http"
+                    android:host="www.google.com"
+                    android:pathPrefix="/maps" />
+            </intent-filter>
+
+            <!-- https://maps.app.goo.gl/... -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
+                    android:host="maps.app.goo.gl" />
+            </intent-filter>
+
+            <!-- https://maps.google.com/... (common share host) -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
+                    android:host="maps.google.com" />
+                <data android:scheme="http"
+                    android:host="maps.google.com" />
+            </intent-filter>
+
+            <!-- Older shortener: https://goo.gl/maps/... -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
+                    android:host="goo.gl"
+                    android:pathPrefix="/maps" />
+                <data android:scheme="http"
+                    android:host="goo.gl"
+                    android:pathPrefix="/maps" />
+            </intent-filter>
+
+            <!-- New shortener: https://goo.gle/maps/... -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
+                    android:host="goo.gle"
+                    android:pathPrefix="/maps" />
+                <data android:scheme="http"
+                    android:host="goo.gle"
+                    android:pathPrefix="/maps" />
+            </intent-filter>
+
+            <!-- Google generic: https://google.com/maps/... (without www) -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
+                    android:host="google.com"
+                    android:pathPrefix="/maps" />
+                <data android:scheme="http"
+                    android:host="google.com"
+                    android:pathPrefix="/maps" />
+            </intent-filter>
+
+            <!-- Google short domain: https://g.co/maps/... -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
+                    android:host="g.co"
+                    android:pathPrefix="/maps" />
+                <data android:scheme="http"
+                    android:host="g.co"
+                    android:pathPrefix="/maps" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".service.LocationTrackingService"
+            android:exported="false"
+            android:foregroundServiceType="location"
+            android:stopWithTask="false" />
+
+        <receiver
+            android:name=".service.NavigationNotificationActionReceiver"
+            android:exported="false" />
+
+        <service
+            android:name=".auto.service.AACarAppService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="androidx.car.app.CarAppService" />
+                <category android:name="androidx.car.app.category.NAVIGATION" />
+            </intent-filter>
+        </service>
+
+        <receiver
+            android:name=".auto.receivers.AASessionReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.basarsoft.connectedyolbil.AA_SESSION_START" />
+            </intent-filter>
+        </receiver>
+
+        <meta-data
+            android:name="androidx.car.app.minCarApiLevel"
+            android:value="1" />
+
+        <meta-data
+            android:name="com.google.android.gms.car.application"
+            android:resource="@xml/automotive_app_desc"/>
+    </application>
+</manifest>

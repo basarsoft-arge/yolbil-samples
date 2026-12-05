@@ -1,0 +1,26 @@
+<resources>
+
+    <!-- Varsayılan Uygulama Teması -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+    </style>
+
+    <!-- Özel AlertDialog Stili -->
+    <style name="CustomAlertDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <!-- Arka planı koyu mavi yapıyoruz -->
+        <item name="android:background">@drawable/custom_dialog_background</item>
+
+        <!-- Başlık ve mesaj metin renklerini beyaz yapıyoruz -->
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/black</item>
+
+        <!-- Evet ve Hayır butonlarının renkleri -->
+        <item name="buttonTint">@color/black</item>
+
+        <!-- Diyalog köşelerini yuvarlatıyoruz -->
+        <item name="android:windowBackground">@drawable/custom_dialog_background</item>
+    </style>
+
+</resources>

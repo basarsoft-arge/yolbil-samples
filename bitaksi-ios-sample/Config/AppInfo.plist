@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Yolbil Navigasyon</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Yerel test sunucusuna bağlanmak için yerel ağ izni gereklidir.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Yolbil Navigasyon, arka planda da navigasyon sağlamak için konumunuza sürekli erişime ihtiyaç duyar.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>Yolbil Navigasyon, arka planda da navigasyon sağlamak için konumunuza erişime ihtiyaç duyar.</string>
+	<key>NSLocationTemporaryUsageDescriptionDictionary</key>
+	<dict>
+		<key>NavigationPreciseLocation</key>
+		<string>Yolbil Navigasyon, konumunuzu doğru yolda göstermek ve güvenilir navigasyon sağlamak için hassas konuma ihtiyaç duyar.</string>
+	</dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Yolbil Navigasyon, size yol tarifi sağlamak için konumunuza erişime ihtiyaç duyar.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Yolbil Navigasyon, sesli adres arama için mikrofonunuza erişime ihtiyaç duyar.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>Yolbil Navigasyon, konum ve yön doğruluğunu iyileştirmek için cihaz hareket verilerine ihtiyaç duyar.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Yolbil Navigasyon, sesli adres aramada söylediklerinizi metne dönüştürmek için konuşma tanımaya ihtiyaç duyar.</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<true/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>CPTemplateApplicationSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneClassName</key>
+					<string>CPTemplateApplicationScene</string>
+					<key>UISceneConfigurationName</key>
+					<string>CarPlay Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).CarPlaySceneDelegate</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>location</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportsCarPlay</key>
+	<true/>
+	<key>YB_BUILD_ENVIRONMENT</key>
+	<string>$(YB_BUILD_ENVIRONMENT)</string>
+	<key>YB_CRASHLYTICS_COLLECTION_ENABLED</key>
+	<string>$(YB_CRASHLYTICS_COLLECTION_ENABLED)</string>
+</dict>
+</plist>

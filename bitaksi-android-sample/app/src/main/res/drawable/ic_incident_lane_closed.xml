@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Source: serit_kapali.svg -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="30dp" android:height="30dp" android:viewportWidth="30" android:viewportHeight="30">
+    <path android:pathData="M14.875 29.375c8.008 0 14.5-6.492 14.5-14.5s-6.492-14.5-14.5-14.5-14.5 6.492-14.5 14.5 6.492 14.5 14.5 14.5Z" android:fillColor="#ffffff" android:strokeColor="#17263C" android:strokeAlpha=".28" android:strokeWidth=".75" />
+    <path android:pathData="M14.875 27.225c6.82 0 12.35-5.53 12.35-12.35s-5.53-12.35-12.35-12.35-12.35 5.53-12.35 12.35 5.53 12.35 12.35 12.35" android:fillColor="#F3B544" />
+    <path android:pathData="M14.875 7.675v2.1m0 3.8v2.6m0 3.8v2.1" android:fillColor="#00000000" android:strokeColor="#222A35" android:strokeWidth="1.55" android:strokeLineCap="round" />
+    <path android:pathData="M8.475 20.321V9.43m2.2 2.3-2.2-2.3-2.2 2.3" android:fillColor="#00000000" android:strokeColor="#222A35" android:strokeWidth="1.85" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="m20.075 9.475 1.7 1.7m0 0 1.7 1.7m-1.7-1.7 1.7-1.7m-1.7 1.7-1.7 1.7m1.7 4.4v3" android:fillColor="#00000000" android:strokeColor="#222A35" android:strokeWidth="1.85" android:strokeLineCap="round" />
+</vector>

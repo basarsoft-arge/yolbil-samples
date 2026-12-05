@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_poi_location">Place information</string>
+    <string name="tile_poi_close">Close</string>
+    <string name="tile_poi_route">Get directions</string>
+    <string name="tile_poi_no_photos">No photos available</string>
+    <string name="tile_poi_expand_photo">Expand photo</string>
+    <string name="tile_poi_photo_error">Could not load photo</string>
+    <string name="tile_poi_retry">Try again</string>
+    <string name="tile_poi_no_app">No app available for this action</string>
+    <string name="tile_poi_loading">Loading place details…</string>
+    <string name="tile_poi_error">Could not load details. Check your connection and try again.</string>
+    <string name="tile_poi_address">Address</string>
+    <string name="tile_poi_copied">Address copied</string>
+    <string name="tile_poi_copy_address">Copy address</string>
+    <string name="tile_poi_website">Website</string>
+    <string name="tile_poi_email">Email</string>
+    <string name="tile_poi_no_contact">No additional contact information available for this place.</string>
+    <string name="tile_poi_photo_description">%1$s, photo %2$d</string>
+    <string name="tile_poi_photo_count">%1$d / %2$d</string>
+    <string name="tile_poi_phone">Phone</string>
+    <string name="tile_poi_mobile">Mobile</string>
+</resources>

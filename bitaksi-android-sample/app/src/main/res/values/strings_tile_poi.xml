@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_poi_location">Konum bilgisi</string>
+    <string name="tile_poi_close">Kapat</string>
+    <string name="tile_poi_route">Rota oluştur</string>
+    <string name="tile_poi_no_photos">Fotoğraf bulunmuyor</string>
+    <string name="tile_poi_expand_photo">Fotoğrafı büyüt</string>
+    <string name="tile_poi_photo_error">Fotoğraf yüklenemedi</string>
+    <string name="tile_poi_retry">Yeniden dene</string>
+    <string name="tile_poi_no_app">Bu işlem için uygun uygulama bulunamadı</string>
+    <string name="tile_poi_loading">Konum detayları getiriliyor…</string>
+    <string name="tile_poi_error">Detaylar alınamadı. Bağlantınızı kontrol edip yeniden deneyebilirsiniz.</string>
+    <string name="tile_poi_address">Adres</string>
+    <string name="tile_poi_copied">Adres kopyalandı</string>
+    <string name="tile_poi_copy_address">Adresi kopyala</string>
+    <string name="tile_poi_website">Web sitesi</string>
+    <string name="tile_poi_email">E-posta</string>
+    <string name="tile_poi_no_contact">Bu konum için ek iletişim bilgisi bulunmuyor.</string>
+    <string name="tile_poi_photo_description">%1$s, fotoğraf %2$d</string>
+    <string name="tile_poi_photo_count">%1$d / %2$d</string>
+    <string name="tile_poi_phone">Telefon</string>
+    <string name="tile_poi_mobile">Cep telefonu</string>
+</resources>

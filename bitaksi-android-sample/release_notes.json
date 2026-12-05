@@ -1,0 +1,30 @@
+{
+  "id": "2.0.27",
+  "version": "2.0.27",
+  "publishedAt": "2026-11-29",
+  "enabled": true,
+  "showOncePerVersion": false,
+  "title": "Bu sürümde neler yeni?",
+  "items": [
+    "Yerel sesi: Sesli yönlendirmede çevrimdışı çalışan yerel yapay zekâ sesinin varsayılan olarak kullanılması.",
+    "Çift bip ile yönlendirme: Sesli anons yerine çift bip sesiyle yönlendirme seçeneğinin kullanılabilmesi.",
+    "Birleşik manevra anonsları: Art arda gelen manevraların 'ardından', 'sonra' gibi bağlaçlarla tek anonsta söylenmesi ve rota adımlarında doğru manevra ikonlarının gösterilmesi.",
+    "Dinlenme tesisi yönlendirmesi: Rotadaki dinlenme tesislerine girişin sesli ve görsel olarak bildirilmesi.",
+    "Boğaz geçiş tercihi: İstanbul'da Boğaz geçişleri için köprü veya tünel tercihinin ayrı ayrı belirlenebilmesi.",
+    "Daha iyi rota önerisi: Önerinin kapatılabilmesi ve bir süre sonra kendiliğinden kapanması.",
+    "Yaya modu yönlendirmesi: Dönüşlerin 20 metre kala sesli bildirilmesi ve yaya rotalarında daha doğru yönlendirme yapılması.",
+    "Arama filtreleri: Yer aramalarında 'Şimdi açık', 'Paket servis', '4+ puan', 'DC şarj', 'Multinet' gibi filtrelerin kullanılabilmesi.",
+    "Konum işlemleri paneli: Seçilen konum için Yol Tarifi, Başlat ve Kaydet seçeneklerinin tek panelde sunulması.",
+    "Trafik olayı uyarıları: Olayların 500 metre kala bildirilmesi ve olay ikonlarının yenilenmesi.",
+    "Dil desteği: Uygulama metinlerinin ve sesli yönlendirmelerin seçilen uygulama dilinde gösterilmesi.",
+
+    "ANDROID AUTO  , APPLE CARPLAY",
+    "Yerel yapay zekâ sesi: Araç ekranındaki ses ayarlarından çevrimdışı yerel yapay zekâ sesinin seçilebilmesi ve varsayılan olarak kullanılması.",
+    "Çift bip ile yönlendirme: Araçta sesli anons yerine çift bip sesiyle yönlendirme seçeneğinin kullanılabilmesi.",
+    "Birleşik manevra anonsları: Art arda gelen manevraların bağlaçlarla tek anonsta söylenmesi ve manevraya çok yaklaşıldığında anonsun kısa tutulması.",
+    "Dinlenme tesisi yönlendirmesi: Rotadaki dinlenme tesislerine girişin araç ekranında ve sesli olarak bildirilmesi.",
+    "Boğaz geçiş tercihi: Telefonda seçilen köprü veya tünel tercihinin araç rotasında da uygulanması.",
+    "Trafik olayı uyarıları: Yaklaşan olayların 500 metre kala bildirilmesi ve yenilenen olay ikonlarıyla gösterilmesi.",
+    "Dil desteği: Araç ekranındaki metinlerin ve sesli yönlendirmelerin seçilen uygulama dilinde sunulması."
+  ]
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Allowed Android Auto host packages -->
+    <string-array name="car_app_hosts_allowlist" translatable="false">
+        <!-- Projected Android Auto on phone -->
+        <item>com.google.android.projection.gearhead</item>
+        <!-- AAOS Car App host on Automotive OS devices -->
+        <item>com.google.android.apps.automotive.carservice</item>
+    </string-array>
+</resources>
