@@ -51,16 +51,14 @@ implementation("com.basarsoft.yolbil:yolbil-mobile-sdk:3.0.13-rc.1")
 Ayar tek yerde: `screens/map/navigation/ServicesOptV2Routing.kt`.
 
 ```kotlin
-builder.useServicesOptV2(apiKey)            // BasarRouting / RouteDetail / RouteProgress V2 uçları + apiKey
-builder.setRequestFieldNaming("snake_case")
+builder.setApiKey(apiKey)                   // varsayılan: Yerli Navigasyon yolları, camelCase, yalnız apiKey
 // base URL: https://servicesopt.basarsoft.com.tr
 ```
 
 `BaseSettings.SERVICESOPT_MODE` iki yöntemden birini seçer:
 
-- `V2_PATHS` (varsayılan): `/api/v2/Basar/BasarRouting`, `/RouteDetail`, `/RouteProgress`, snake_case + apiKey.
-- `API_KEY_ONLY`: Yerli Navigasyon yolları (`/route-service/api/route`, camelCase), yalnız apiKey.
-  Detay ve ilerleme uçları servis tarafında açıldığında kullanılabilir.
+- `API_KEY_ONLY` (varsayılan): Yerli Navigasyon yolları (`/route-service/api/route`, `/detail`, `/progress`), camelCase, yalnız apiKey.
+- `V2_PATHS`: `/api/v2/Basar/BasarRouting`, `/RouteDetail`, `/RouteProgress`, snake_case + apiKey (`useServicesOptV2(apiKey)` + `setRequestFieldNaming("snake_case")`).
 
 ## Doküman
 

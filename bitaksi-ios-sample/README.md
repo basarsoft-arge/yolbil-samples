@@ -32,16 +32,14 @@ Xcode → File → Add Package Dependencies → `https://github.com/basarsoft-ar
 Ayar tek yerde: `Services/ServicesOptV2Routing.swift`.
 
 ```swift
-builder?.useServicesOptV2(apiKey)          // BasarRouting / RouteDetail / RouteProgress V2 uçları + apiKey
-builder?.setRequestFieldNaming("snake_case")
+builder?.setApiKey(apiKey)                 // varsayılan: Yerli Navigasyon yolları, camelCase, yalnız apiKey
 // base URL: https://servicesopt.basarsoft.com.tr
 ```
 
 `Constants.API.servicesOptMode` iki yöntemden birini seçer:
 
-- `.v2Paths` (varsayılan): `/api/v2/Basar/BasarRouting`, `/RouteDetail`, `/RouteProgress`, snake_case + apiKey.
-- `.apiKeyOnly`: Yerli Navigasyon yolları (`/route-service/api/route`, camelCase), yalnız apiKey.
-  Detay ve ilerleme uçları servis tarafında açıldığında kullanılabilir.
+- `.apiKeyOnly` (varsayılan): Yerli Navigasyon yolları (`/route-service/api/route`, `/detail`, `/progress`), camelCase, yalnız apiKey.
+- `.v2Paths`: `/api/v2/Basar/BasarRouting`, `/RouteDetail`, `/RouteProgress`, snake_case + apiKey (`useServicesOptV2(apiKey)` + `setRequestFieldNaming("snake_case")`).
 
 ## Doküman
 

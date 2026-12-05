@@ -13,8 +13,8 @@ Yolbil Mobile SDK **3.0.13-rc.1** ile rota, navigasyon ve rota ilerlemesini `ser
 Kısa kullanım:
 
 ```text
-builder.useServicesOptV2(apiKey)
-builder.setRequestFieldNaming("snake_case")
+builder.setApiKey(apiKey)            // varsayılan (Yerli Navigasyon yolları, camelCase)
+// alternatif: builder.useServicesOptV2(apiKey) + builder.setRequestFieldNaming("snake_case")
 base URL: https://servicesopt.basarsoft.com.tr
 ```
 

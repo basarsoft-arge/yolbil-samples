@@ -146,7 +146,7 @@ enum Constants {
             /// Ara yöntem: `/api/v2/Basar/...` yolları + snake_case alanlar + apiKey. Bugün uçtan uca çalışan.
             case v2Paths
         }
-        static let servicesOptMode: ServicesOptMode = .v2Paths
+        static let servicesOptMode: ServicesOptMode = .apiKeyOnly
         /// servicesopt V2 adresi. Uzaktan yapılandırmadaki `routingHost` (V1) bunu değiştirmez.
         static let servicesOptV2BaseURL = "https://servicesopt.basarsoft.com.tr"
         /// Rota servisi adresi: V2 akışının rota/detay/ilerleme isteklerinin gittiği yer.

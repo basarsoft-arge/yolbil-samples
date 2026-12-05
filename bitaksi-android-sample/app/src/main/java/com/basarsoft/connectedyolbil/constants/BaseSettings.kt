@@ -87,7 +87,7 @@ object BaseSettings {
         V2_PATHS,
     }
 
-    val SERVICESOPT_MODE = ServicesOptMode.V2_PATHS
+    val SERVICESOPT_MODE = ServicesOptMode.API_KEY_ONLY
     /** Rota servisi adresi: V2 akışının rota/detay/ilerleme isteklerinin gittiği yer. */
     val NAVIGATION_ROUTE_BASE_URL: String
         get() = if (USE_SERVICESOPT_V2_ROUTING) SERVICESOPT_V2_BASE_URL else NAVIGATION_GATEWAY_BASE_URL
